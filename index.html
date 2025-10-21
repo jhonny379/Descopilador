@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Comparador de APK – Descopilador Inteligente</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Descopilador Inteligente</h1>
+    <p>Compare dois APKs lado a lado, com progresso detalhado, etapas e relatório final.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Selecione os APKs</h2>
+      <div class="row">
+        <div class="col">
+          <label for="apkA">APK A</label>
+          <input type="file" id="apkA" accept=".apk" />
+        </div>
+        <div class="col">
+          <label for="apkB">APK B</label>
+          <input type="file" id="apkB" accept=".apk" />
+        </div>
+      </div>
+      <div class="row">
+        <button id="analyzeBtn">Comparar APKs</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Progresso da Descopilação</h2>
+
+      <div class="progress-row">
+        <div class="label">APK A</div>
+        <div class="progress"><div id="progressA" class="bar"></div></div>
+        <div id="detailsA" class="badges"></div>
+        <div id="stepsA" class="steps"></div>
+      </div>
+
+      <div class="progress-row">
+        <div class="label">APK B</div>
+        <div class="progress"><div id="progressB" class="bar"></div></div>
+        <div id="detailsB" class="badges"></div>
+        <div id="stepsB" class="steps"></div>
+      </div>
+
+      <div class="progress-row">
+        <div class="label">Geral</div>
+        <div class="progress"><div id="progressAll" class="bar"></div></div>
+        <div id="detailsAll" class="badges"></div>
+        <div id="stepsAll" class="steps"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Relatório de Diferenças</h2>
+      <div id="report" class="grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>Arquivos (Unificados)</h2>
+      <div class="row">
+        <input type="text" id="fileSearch" placeholder="Filtrar arquivos..." />
+      </div>
+      <div id="filesUnifiedList" class="list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Feito para análise rápida e visual clara. Otimizado para Windows.</small>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
